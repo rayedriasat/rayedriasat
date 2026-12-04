@@ -12,6 +12,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=34D399&center=true&vCenter=true&width=820&height=40&lines=%24+build+rag_systems+--offline-first;%24+compress+ml_models+--deployable;%24+ship+full_stack_products+--real-users;%24+automate+workflows+--save-hours" alt="Terminal-style typing animation">
 </picture>
 
+<a href="https://rayedriasat.github.io/"><img src="https://img.shields.io/badge/Portfolio-1F44D6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+<a href="https://rayedriasat.github.io/files/Rayed_Riasat_Rabbi_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-18213A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (PDF)"></a>
 <a href="mailto:rayedriasat@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/rayed-riasat-rabbi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://rayedriasat.github.io/lumina/"><img src="https://img.shields.io/badge/Live%20App%20%C2%B7%20Lumina-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Lumina live app"></a>
@@ -26,15 +28,15 @@
 <table>
   <tr>
     <td width="140"><b>Identity</b></td>
-    <td>CSE undergraduate at North South University, Dhaka</td>
+    <td>Senior CSE undergraduate at North South University, Dhaka &middot; CGPA 3.83/4.00</td>
   </tr>
   <tr>
-    <td><b>Builds</b></td>
-    <td>RAG systems, AI agents, ML compression research, offline-first apps, workflow automation</td>
+    <td><b>Seeking</b></td>
+    <td><b>Funded MSc and PhD positions in machine learning</b>: multimodal reliability, interpretability and model editing, efficient inference</td>
   </tr>
   <tr>
     <td><b>Recognition</b></td>
-    <td><b>ICPC Asia Dhaka Regionalist</b> &middot; 100% merit <b>scholarship</b> &middot; APMEE 2025 Best Session Performer</td>
+    <td>Lead-author manuscript under review &middot; <b>ICPC Asia Dhaka Regionalist</b> (2025, qualified again for 2026) &middot; 100% merit <b>scholarship</b> &middot; APMEE 2025 Best Session Performer</td>
   </tr>
   <tr>
     <td><b>Current mode</b></td>
@@ -46,7 +48,7 @@
   </tr>
   <tr>
     <td><b>Open to</b></td>
-    <td>AI research collaborations, full-stack engineering roles, internships</td>
+    <td>Graduate research positions, research assistant roles, AI research collaborations</td>
   </tr>
 </table>
 
@@ -225,11 +227,15 @@ so it never depends on a third-party widget staying online.</sub>
   </tr>
   <tr>
     <td><b>Evaluation methodology</b></td>
-    <td>Placebo-controlled evaluation of training-free mitigation methods for vision-language models: convex-hull frontiers at matched coverage, paired bootstrap intervals, and a reproduction gate that pins every reported number to a banked run <sub>(private &middot; under review)</sub></td>
+    <td>Do training-free hallucination fixes make vision-language models more visually grounded, or only quieter? Lead-author study with controlled baselines and uncertainty estimates <sub>(manuscript under double-blind review)</sub></td>
+  </tr>
+  <tr>
+    <td><b>Speech transformers</b></td>
+    <td>What the silent padding in Whisper-family models does inside the network, and a training-free way to skip most of that encoder computation <sub>(manuscript in preparation)</sub></td>
   </tr>
   <tr>
     <td><b>Representation surgery</b></td>
-    <td>Covariance and activation statistics over transformer projection layers, aimed at editing model behaviour without retraining <sub>(private)</sub></td>
+    <td>Testing whether weight edits really remove a concept from a vision-language model, working toward a closed-form edit that keeps measured capabilities <sub>(supervised research)</sub></td>
   </tr>
   <tr>
     <td><b>Parameter-efficient fine-tuning</b></td>
@@ -337,7 +343,7 @@ results before any number is trusted.</sub>
       <p><b>DeepLearning.AI &middot; Stanford Online</b></p>
       <p>Regression, classification, model evaluation, and the supervised learning foundations behind the rest of the stack.</p>
       <img src="assets/Supervised%20ML%20cert.png" alt="Supervised Machine Learning certificate" width="100%">
-      <p><a href="https://www.coursera.org/account/accomplishments/records/CABAIJ27871G">Verify certificate</a></p>
+      <p><a href="https://coursera.org/verify/CABAIJ27871G">Verify certificate</a></p>
     </td>
   </tr>
 </table>
@@ -370,7 +376,7 @@ workflow, then delete the two comment markers around the block below.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<b>Open to AI research, full-stack engineering, internships, and ambitious student-built products.</b>
+<b>Looking for funded MSc and PhD positions in machine learning. Full portfolio: <a href="https://rayedriasat.github.io/">rayedriasat.github.io</a></b>
 
 <br>
 
