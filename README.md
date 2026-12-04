@@ -14,7 +14,7 @@
 
 <a href="https://rayedriasat.github.io/"><img src="https://img.shields.io/badge/Portfolio-1F44D6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://rayedriasat.github.io/files/Rayed_Riasat_Rabbi_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-18213A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (PDF)"></a>
-<a href="mailto:rayedriasat@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:rayed.rabbi@northsouth.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email: rayed.rabbi@northsouth.edu"></a>
 <a href="https://www.linkedin.com/in/rayed-riasat-rabbi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -375,7 +375,7 @@ workflow, then delete the two comment markers around the block below.
 
 <br><br>
 
-<a href="mailto:rayedriasat@gmail.com"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+<a href="mailto:rayed.rabbi@northsouth.edu"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email me: rayed.rabbi@northsouth.edu"></a>
 <a href="https://rayedriasat.github.io/files/Rayed_Riasat_Rabbi_CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-18213A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV"></a>
 
 <br>
